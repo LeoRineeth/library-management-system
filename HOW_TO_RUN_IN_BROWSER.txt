@@ -1,0 +1,21 @@
+How to run in browser (from terminal)
+====================================
+
+1. Open terminal in:
+   C:\Users\Admin\Desktop\DBMS\library_management
+
+2. Install dependencies (first time only):
+   npm run install-all
+
+3. Setup database (first time or after DB reset):
+   node backend/setup_database.js
+
+4. Start backend + frontend:
+   npm start
+
+5. Open browser:
+   http://localhost:5173
+
+Notes:
+- Keep the terminal running while using the app.
+- Backend API runs on: http://localhost:5000
